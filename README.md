@@ -16,7 +16,7 @@ The goal of the agent is to land the spacecraft safely by controlling its thrust
 
 ---
 
-## ⚙️ Method
+## Method
 
 The agent is trained using **Deep Q-Learning (DQN)** with the following components:
 
