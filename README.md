@@ -47,9 +47,3 @@ Below is a rollout of the trained agent successfully landing the spacecraft:
 ![Trained agent](lunarlander.gif)
 
 ---
-
-## How to Run
-
-### Train the agent
-```bash
-uv run python -m src.train
